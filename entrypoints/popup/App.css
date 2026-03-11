@@ -1,0 +1,118 @@
+.shell {
+  min-width: 360px;
+  min-height: 420px;
+  padding: 18px;
+}
+
+.panel {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(141, 104, 62, 0.22);
+  border-radius: 24px;
+  padding: 22px;
+  background:
+    radial-gradient(circle at top right, rgba(255, 231, 196, 0.92), transparent 34%),
+    linear-gradient(180deg, rgba(255, 248, 234, 0.98), rgba(247, 238, 219, 0.98));
+  box-shadow:
+    0 20px 40px rgba(79, 57, 34, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.panel::after {
+  content: '';
+  position: absolute;
+  inset: auto -48px -64px auto;
+  width: 164px;
+  height: 164px;
+  border-radius: 999px;
+  background: rgba(166, 102, 42, 0.12);
+  filter: blur(4px);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #8d683e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  color: #26170d;
+  font-size: 30px;
+  line-height: 1.05;
+}
+
+.summary {
+  margin: 14px 0 22px;
+  color: #61452b;
+  font-size: 14px;
+}
+
+.primary-action {
+  width: 100%;
+  min-height: 52px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #9c5721, #d3812d);
+  color: #fff8ef;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 14px 24px rgba(156, 87, 33, 0.26);
+}
+
+.primary-action:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 28px rgba(156, 87, 33, 0.32);
+}
+
+.primary-action:disabled {
+  cursor: progress;
+  opacity: 0.82;
+}
+
+.status-card {
+  position: relative;
+  z-index: 1;
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(120, 85, 54, 0.14);
+  backdrop-filter: blur(8px);
+}
+
+.status-card p {
+  margin: 8px 0 0;
+  color: #3f2d1d;
+  font-size: 13px;
+}
+
+.status-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.status-idle .status-label {
+  color: #7d603e;
+}
+
+.status-saving .status-label {
+  color: #91561d;
+}
+
+.status-success .status-label {
+  color: #2c6a38;
+}
+
+.status-error .status-label {
+  color: #9d3022;
+}

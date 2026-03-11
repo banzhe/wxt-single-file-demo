@@ -1,0 +1,38 @@
+:root {
+  font-family: Bahnschrift, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #26170d;
+  background:
+    radial-gradient(circle at top, rgba(255, 236, 205, 0.92), transparent 40%),
+    linear-gradient(180deg, #f7ead2, #ecdcc0);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  min-height: 420px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    opacity 180ms ease;
+}
+
+button:focus-visible {
+  outline: 2px solid rgba(156, 87, 33, 0.55);
+  outline-offset: 3px;
+}
